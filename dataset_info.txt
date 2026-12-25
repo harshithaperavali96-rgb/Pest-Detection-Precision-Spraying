@@ -1,0 +1,97 @@
+
+AGRICULTURAL PEST DETECTION
+DATASET INFORMATION
+========================================
+
+1. DATASET OVERVIEW
+
+The proposed dataset consists of agricultural
+images representing different pest categories
+and healthy crop conditions.
+
+2. SUGGESTED DATASET SOURCE
+
+IP102 Agricultural Pest Dataset
+
+Reference:
+https://github.com/xpwu95/IP102
+
+A suitable subset of pest images can be selected
+for training the classification model.
+
+Healthy crop images must be collected separately
+from an appropriate source.
+
+3. TARGET CLASS CATEGORIES
+
+- Aphids
+- Caterpillars
+- Whiteflies
+- Beetles
+- Healthy Crops
+
+4. IMAGE SPECIFICATIONS
+
+Image Formats: JPG, JPEG, PNG
+Target Image Size: 224 x 224 pixels
+Color Format: RGB
+Pixel Normalization: 0 to 1
+
+5. DATASET ORGANIZATION
+
+dataset/
+    aphids/
+    caterpillars/
+    whiteflies/
+    beetles/
+    healthy/
+
+6. PROPOSED DATASET SPLIT
+
+Training Data: 70%
+Validation Data: 15%
+Testing Data: 15%
+
+7. IMAGE PREPROCESSING
+
+- Image Resizing
+- RGB Color Conversion
+- Pixel Normalization
+- Invalid Image Removal
+- Class Label Assignment
+
+8. DATA AUGMENTATION
+
+- Random Rotation
+- Horizontal Flipping
+- Random Zoom
+- Brightness Adjustment
+
+Data augmentation should be applied only
+to the training dataset.
+
+9. DATASET APPLICATIONS
+
+- Agricultural Pest Classification
+- Crop Health Monitoring
+- Computer Vision
+- Deep Learning
+- Precision Farming
+
+10. DATASET STATUS
+
+The original academic project dataset
+is currently unavailable.
+
+The dataset source and class categories
+listed above are proposed for reconstructing
+the project.
+
+Images must be collected, organized and
+validated before model training.
+
+No dataset size or experimental results
+are claimed.
+
+AUTHOR
+Peravali Harshitha
