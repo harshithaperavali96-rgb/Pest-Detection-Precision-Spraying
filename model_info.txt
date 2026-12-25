@@ -1,0 +1,120 @@
+
+DEEP LEARNING-BASED PEST DETECTION
+AND PRECISION SPRAYING SYSTEM
+========================================
+
+1. MODEL INFORMATION
+
+Algorithm: Convolutional Neural Network (CNN)
+Learning Type: Supervised Deep Learning
+Problem Type: Multiclass Image Classification
+Framework: TensorFlow and Keras
+Programming Language: Python
+
+2. INPUT SPECIFICATIONS
+
+Image Size: 224 x 224 pixels
+Color Channels: 3 (RGB)
+Pixel Normalization: 0 to 1
+
+3. TARGET CLASSES
+
+- Aphids
+- Caterpillars
+- Whiteflies
+- Beetles
+- Healthy Crops
+
+4. MODEL ARCHITECTURE
+
+- Input Layer (224 x 224 x 3)
+- Data Augmentation
+- Convolutional Layer (32 Filters)
+- Max Pooling Layer
+- Convolutional Layer (64 Filters)
+- Max Pooling Layer
+- Convolutional Layer (128 Filters)
+- Max Pooling Layer
+- Global Average Pooling
+- Dense Layer (128 Neurons)
+- Dropout Layer (0.5)
+- Softmax Output Layer (5 Classes)
+
+5. TRAINING CONFIGURATION
+
+Optimizer: Adam
+Loss Function: Sparse Categorical Crossentropy
+Activation Function: ReLU
+Output Activation: Softmax
+Maximum Epochs: 20
+Batch Size: 32
+Early Stopping Patience: 5
+Random Seed: 42
+
+6. PROPOSED DATASET SPLIT
+
+Training Data: 70%
+Validation Data: 15%
+Testing Data: 15%
+
+7. EVALUATION METRICS
+
+- Classification Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- Training and Validation Loss
+
+8. PRECISION SPRAYING SIMULATION
+
+Confidence Threshold: 80%
+
+Healthy Crop:
+Simulated Sprayer OFF
+
+Pest Predicted Above Threshold:
+Simulated Sprayer ON
+
+Low Confidence:
+Manual Review Required
+
+The threshold is illustrative and has not
+been validated for agricultural deployment.
+
+9. EXPECTED OUTPUT FILES
+
+- pest_detection_model.keras
+- class_names.npy
+- classification_report.txt
+- confusion_matrix.png
+- model_accuracy.png
+- model_loss.png
+- pest_prediction.jpg
+- spraying_log.json
+
+10. APPLICATIONS
+
+- Smart Agriculture
+- Agricultural Pest Classification
+- Precision Farming
+- Crop Health Monitoring
+- Sustainable Agricultural Management
+
+11. MODEL STATUS AND LIMITATIONS
+
+This is a reconstructed implementation of
+a previously completed academic project.
+
+The original dataset, trained model and
+experimental results are unavailable.
+
+Model training and evaluation are pending.
+No verified accuracy is currently claimed.
+
+The precision spraying module is a software
+simulation and does not control physical
+spraying equipment.
+
+AUTHOR
+Peravali Harshitha
