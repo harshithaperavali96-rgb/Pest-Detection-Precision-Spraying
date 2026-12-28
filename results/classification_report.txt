@@ -1,0 +1,14 @@
+Test Accuracy: 0.7067
+Test Loss: 0.8390
+
+              precision    recall  f1-score   support
+
+      aphids       0.50      0.67      0.57        15
+caterpillars       0.80      0.27      0.40        15
+  whiteflies       1.00      0.80      0.89        15
+     beetles       0.67      0.80      0.73        15
+     healthy       0.75      1.00      0.86        15
+
+    accuracy                           0.71        75
+   macro avg       0.74      0.71      0.69        75
+weighted avg       0.74      0.71      0.69        75

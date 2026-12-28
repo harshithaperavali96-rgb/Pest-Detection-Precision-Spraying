@@ -1,120 +1,64 @@
+MODEL INFORMATION
+=================
 
-DEEP LEARNING-BASED PEST DETECTION
-AND PRECISION SPRAYING SYSTEM
-========================================
+Project: Deep Learning-Based Pest Detection
+         and Precision Spraying System
 
-1. MODEL INFORMATION
-
-Algorithm: Convolutional Neural Network (CNN)
-Learning Type: Supervised Deep Learning
-Problem Type: Multiclass Image Classification
+Model Type: Convolutional Neural Network (CNN)
 Framework: TensorFlow and Keras
-Programming Language: Python
+Input Image Size: 224 x 224 x 3
+Number of Classes: 5
 
-2. INPUT SPECIFICATIONS
+CLASS LABELS
+------------
+1. Aphids
+2. Caterpillars
+3. Whiteflies
+4. Beetles
+5. Healthy
 
-Image Size: 224 x 224 pixels
-Color Channels: 3 (RGB)
-Pixel Normalization: 0 to 1
+DATASET INFORMATION
+-------------------
+Total Images: 500
+Training Images: 350
+Validation Images: 75
+Testing Images: 75
 
-3. TARGET CLASSES
+MODEL PERFORMANCE
+-----------------
+Test Accuracy: 70.67%
+Weighted Precision: 74%
+Weighted Recall: 71%
+Weighted F1-Score: 69%
 
-- Aphids
-- Caterpillars
-- Whiteflies
-- Beetles
-- Healthy Crops
+MODEL FILES
+-----------
+models/pest_detection_model.keras
+models/class_names.npy
 
-4. MODEL ARCHITECTURE
+EVALUATION FILES
+----------------
+results/classification_report.txt
+results/confusion_matrix.png
+results/model_accuracy.png
+results/model_loss.png
+results/pest_prediction.jpg
+results/spraying_log.json
 
-- Input Layer (224 x 224 x 3)
-- Data Augmentation
-- Convolutional Layer (32 Filters)
-- Max Pooling Layer
-- Convolutional Layer (64 Filters)
-- Max Pooling Layer
-- Convolutional Layer (128 Filters)
-- Max Pooling Layer
-- Global Average Pooling
-- Dense Layer (128 Neurons)
-- Dropout Layer (0.5)
-- Softmax Output Layer (5 Classes)
+MODEL STATUS
+------------
+Training: Completed
+Evaluation: Completed
+Sample Prediction: Tested
+Precision Spraying Simulation: Tested
 
-5. TRAINING CONFIGURATION
-
-Optimizer: Adam
-Loss Function: Sparse Categorical Crossentropy
-Activation Function: ReLU
-Output Activation: Softmax
-Maximum Epochs: 20
-Batch Size: 32
-Early Stopping Patience: 5
-Random Seed: 42
-
-6. PROPOSED DATASET SPLIT
-
-Training Data: 70%
-Validation Data: 15%
-Testing Data: 15%
-
-7. EVALUATION METRICS
-
-- Classification Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
-- Training and Validation Loss
-
-8. PRECISION SPRAYING SIMULATION
-
-Confidence Threshold: 80%
-
-Healthy Crop:
-Simulated Sprayer OFF
-
-Pest Predicted Above Threshold:
-Simulated Sprayer ON
-
-Low Confidence:
-Manual Review Required
-
-The threshold is illustrative and has not
-been validated for agricultural deployment.
-
-9. EXPECTED OUTPUT FILES
-
-- pest_detection_model.keras
-- class_names.npy
-- classification_report.txt
-- confusion_matrix.png
-- model_accuracy.png
-- model_loss.png
-- pest_prediction.jpg
-- spraying_log.json
-
-10. APPLICATIONS
-
-- Smart Agriculture
-- Agricultural Pest Classification
-- Precision Farming
-- Crop Health Monitoring
-- Sustainable Agricultural Management
-
-11. MODEL STATUS AND LIMITATIONS
-
-This is a reconstructed implementation of
-a previously completed academic project.
-
-The original dataset, trained model and
-experimental results are unavailable.
-
-Model training and evaluation are pending.
-No verified accuracy is currently claimed.
-
-The precision spraying module is a software
-simulation and does not control physical
-spraying equipment.
+LIMITATIONS
+-----------
+Limited dataset size.
+Caterpillar classification requires improvement.
+Physical spraying hardware is not integrated.
+Real-world agricultural validation is pending.
 
 AUTHOR
+------
 Peravali Harshitha

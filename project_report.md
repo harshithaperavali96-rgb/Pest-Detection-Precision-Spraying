@@ -1,190 +1,129 @@
+# Project Report
 
-# Deep Learning-Based Pest Detection and Precision Spraying System
+## Project Title
 
-## 1. Abstract
+Deep Learning-Based Pest Detection and Precision Spraying System
 
-Agricultural pests affect crop productivity and quality.
-Traditional pest management methods may involve excessive
-pesticide application and manual monitoring.
+## Abstract
 
-This project presents a deep learning-based approach to
-agricultural pest classification using computer vision
-and a precision spraying decision simulation.
+This project uses deep learning and computer vision
+to classify agricultural pests from images and simulate
+precision spraying decisions based on prediction confidence.
 
-## 2. Problem Statement
+A Convolutional Neural Network (CNN) was trained using
+500 agricultural images across five categories.
+The model achieved 70.67% accuracy on 75 test images.
 
-Manual pest identification can be time-consuming and
-inefficient. An intelligent image classification system
-can support agricultural monitoring and assist farmers
-in making informed pest management decisions.
+## Problem Statement
 
-## 3. Project Objectives
+Traditional pesticide spraying may result in unnecessary
+chemical usage, increased agricultural costs and
+environmental damage.
 
-- Identify agricultural pests from crop images.
-- Perform image preprocessing and augmentation.
-- Develop a Convolutional Neural Network (CNN).
-- Classify different agricultural pest categories.
-- Evaluate model classification performance.
-- Simulate precision spraying decisions.
-- Support sustainable agricultural practices.
+This project explores an intelligent approach to pest
+classification and confidence-based spraying decisions.
 
-## 4. Technologies Used
+## Methodology
 
-- Python
-- TensorFlow
-- Keras
-- OpenCV
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
+1. Agricultural image dataset collection.
+2. Image resizing to 224 x 224 pixels.
+3. Image normalization and preprocessing.
+4. Training, validation and testing dataset splitting.
+5. CNN model development and training.
+6. Performance evaluation.
+7. Pest image classification.
+8. Precision spraying simulation.
 
-## 5. Dataset Description
+## Dataset Distribution
 
-The proposed implementation uses agricultural images
-organized into five categories:
+- Aphids: 100 images
+- Caterpillars: 100 images
+- Whiteflies: 100 images
+- Beetles: 100 images
+- Healthy: 100 images
 
-- Aphids
-- Caterpillars
-- Whiteflies
-- Beetles
-- Healthy Crops
+Total: 500 images
 
-The IP102 agricultural pest dataset is a suggested
-source for suitable pest images.
+## Experimental Results
 
-Healthy crop images must be collected separately.
+| Metric | Result |
+|---|---:|
+| Training Images | 350 |
+| Validation Images | 75 |
+| Testing Images | 75 |
+| Test Accuracy | 70.67% |
+| Weighted Precision | 74% |
+| Weighted Recall | 71% |
+| Weighted F1-Score | 69% |
 
-## 6. Methodology
+## Performance Visualization
 
-### Image Preprocessing
+### Accuracy Graph
 
-- Image resizing to 224 x 224 pixels
-- RGB color conversion
-- Pixel normalization
-- Invalid image removal
-- Class label assignment
+![Accuracy](results/model_accuracy.png)
 
-### Data Augmentation
+### Loss Graph
 
-- Horizontal flipping
-- Random rotation
-- Random zoom
-- Brightness adjustment
+![Loss](results/model_loss.png)
 
-### Dataset Splitting
+### Confusion Matrix
 
-- Training: 70%
-- Validation: 15%
-- Testing: 15%
+![Confusion Matrix](results/confusion_matrix.png)
 
-### Deep Learning Model
+### Sample Prediction
 
-The proposed CNN architecture includes convolutional
-layers, max pooling layers, global average pooling,
-dense layers, dropout and a Softmax output layer.
+![Prediction](results/pest_prediction.jpg)
 
-The model uses the Adam optimizer and sparse
-categorical crossentropy loss function.
+## Precision Spraying Simulation
 
-## 7. System Architecture
+The system evaluates prediction confidence before
+generating a simulated spraying decision.
 
-Agricultural Image Input
-        |
-Image Preprocessing
-        |
-CNN Classification Model
-        |
-Pest Category Prediction
-        |
-Confidence Evaluation
-        |
-Precision Spraying Simulation
-        |
-Result Logging
+Sample execution results:
 
-## 8. Precision Spraying Simulation
+| Input Image | Confidence | Sprayer Status |
+|---|---:|---|
+| Aphids | 52.70% | OFF |
+| Healthy | 74.68% | OFF |
 
-The simulation generates a decision based on the
-predicted pest category and model confidence.
+Both samples required manual review due to
+low prediction confidence.
 
-- Healthy crop prediction: Simulated sprayer OFF.
-- Pest prediction above threshold: Simulated ON.
-- Low confidence: Manual review required.
+## Applications
 
-The confidence threshold is illustrative and
-does not represent a validated deployment standard.
+- Smart agriculture research
+- Agricultural pest classification
+- Computer vision-based crop monitoring
+- Precision farming decision-support prototypes
 
-No physical spraying equipment is activated.
+## Limitations
 
-## 9. Evaluation Metrics
+- Limited dataset size.
+- Low recall for caterpillar classification.
+- No physical spraying hardware integration.
+- No spatial pest localization.
+- Potential bias from different dataset sources.
+- Independent field testing is required.
 
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
-- Training and Validation Loss
+## Future Scope
 
-Numerical results will be generated after dataset
-integration, model training and evaluation.
+- Larger and more diverse datasets.
+- Transfer learning for improved accuracy.
+- Real-time pest detection.
+- ESP32 and IoT integration.
+- Hardware-based spraying prototype.
+- Real-world agricultural validation.
 
-## 10. Expected Outputs
+## Conclusion
 
-- Trained CNN model
-- Pest classification report
-- Confusion matrix
-- Training accuracy graph
-- Training loss graph
-- Annotated prediction image
-- Precision spraying simulation log
+The reconstructed project successfully demonstrates
+CNN-based agricultural pest classification and
+confidence-based precision spraying simulation.
 
-## 11. Applications
-
-- Smart Agriculture
-- Precision Farming
-- Agricultural Pest Monitoring
-- Crop Health Analysis
-- Sustainable Farming
-- Computer Vision Applications
-
-## 12. Future Enhancements
-
-- Real-time camera-based pest detection
-- YOLO-based object detection
-- Spatial pest localization
-- ESP32 and IoT integration
-- Sensor-based agricultural monitoring
-- Validated physical spraying mechanisms
-- Mobile application integration
-
-## 13. Limitations
-
-This repository reconstructs a previously completed
-academic project.
-
-The original dataset, trained model and experimental
-results are unavailable.
-
-The reconstructed implementation requires dataset
-integration, execution and validation.
-
-No verified model accuracy, pesticide reduction or
-physical spraying performance is currently claimed.
-
-## 14. Conclusion
-
-The project presents an approach to integrating
-deep learning, computer vision and agricultural
-automation.
-
-The proposed implementation provides a foundation
-for pest classification and precision spraying
-decision support in smart agriculture.
+The model achieved 70.67% test accuracy.
+Further improvements and field validation are
+required before practical agricultural deployment.
 
 ## Author
 
 Peravali Harshitha
-
-B.Tech - Electronics and Communication Engineering
-(Data Science)

@@ -1,0 +1,9 @@
+{
+    "timestamp": "2026-12-28T12:17:33.939742",
+    "predicted_class": "healthy",
+    "confidence": 0.7468,
+    "action": "MANUAL REVIEW REQUIRED",
+    "spray_status": "OFF",
+    "reason": "Low prediction confidence",
+    "simulation_only": true
+}

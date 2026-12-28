@@ -1,97 +1,48 @@
-
-AGRICULTURAL PEST DETECTION
 DATASET INFORMATION
-========================================
 
-1. DATASET OVERVIEW
+Dataset Sources:
 
-The proposed dataset consists of agricultural
-images representing different pest categories
-and healthy crop conditions.
+1. Project-AgML/BAU_insectV2_classification
+https://huggingface.co/datasets/Project-AgML/BAU_insectV2_classification
 
-2. SUGGESTED DATASET SOURCE
+2. Project-AgML/Cassava_whitefly_detection
+https://huggingface.co/datasets/Project-AgML/Cassava_whitefly_detection
 
-IP102 Agricultural Pest Dataset
+3. EdManZoeTech/Plant-Village-Dataset
+https://huggingface.co/datasets/EdManZoeTech/Plant-Village-Dataset
 
-Reference:
-https://github.com/xpwu95/IP102
+Dataset Distribution:
+Aphids: 100
+Caterpillars (armyworms): 100
+Whiteflies: 100
+Beetles: 100
+Healthy: 100
 
-A suitable subset of pest images can be selected
-for training the classification model.
-
-Healthy crop images must be collected separately
-from an appropriate source.
-
-3. TARGET CLASS CATEGORIES
-
-- Aphids
-- Caterpillars
-- Whiteflies
-- Beetles
-- Healthy Crops
-
-4. IMAGE SPECIFICATIONS
-
-Image Formats: JPG, JPEG, PNG
-Target Image Size: 224 x 224 pixels
+Total Images: 500
+Number of Classes: 5
+Image Size: 224 x 224
 Color Format: RGB
-Pixel Normalization: 0 to 1
 
-5. DATASET ORGANIZATION
+Dataset Split:
+Training: 350 images (70%)
+Validation: 75 images (15%)
+Testing: 75 images (15%)
 
-dataset/
-    aphids/
-    caterpillars/
-    whiteflies/
-    beetles/
-    healthy/
+Preprocessing:
+- Image resizing
+- RGB conversion
+- Pixel normalization
+- Stratified dataset splitting
+- Training data augmentation
+- Whitefly cropping using existing bounding boxes
 
-6. PROPOSED DATASET SPLIT
+Model Test Accuracy: 70.67%
 
-Training Data: 70%
-Validation Data: 15%
-Testing Data: 15%
+Limitations:
+- Limited dataset size.
+- Potential bias from different dataset sources.
+- Potential overlap between crops from the same source image.
+- Independent field validation is required.
 
-7. IMAGE PREPROCESSING
-
-- Image Resizing
-- RGB Color Conversion
-- Pixel Normalization
-- Invalid Image Removal
-- Class Label Assignment
-
-8. DATA AUGMENTATION
-
-- Random Rotation
-- Horizontal Flipping
-- Random Zoom
-- Brightness Adjustment
-
-Data augmentation should be applied only
-to the training dataset.
-
-9. DATASET APPLICATIONS
-
-- Agricultural Pest Classification
-- Crop Health Monitoring
-- Computer Vision
-- Deep Learning
-- Precision Farming
-
-10. DATASET STATUS
-
-The original academic project dataset
-is currently unavailable.
-
-The dataset source and class categories
-listed above are proposed for reconstructing
-the project.
-
-Images must be collected, organized and
-validated before model training.
-
-No dataset size or experimental results
-are claimed.
-
-AUTHOR
-Peravali Harshitha
+The dataset is used for academic research
+and demonstration purposes.
