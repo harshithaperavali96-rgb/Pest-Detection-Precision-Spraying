@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+pestenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset files
+dataset/
+processed_data/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
