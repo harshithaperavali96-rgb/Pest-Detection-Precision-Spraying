@@ -50,6 +50,8 @@ The dataset consists of 500 images distributed across five categories.
 
 Armyworm images were mapped to the caterpillar category. Whitefly images were prepared by cropping existing annotated bounding boxes.
 
+Raw dataset images are not included in this repository. Dataset download scripts are provided for reproducibility.
+
 ### Dataset Split
 
 | Dataset | Images | Percentage |
@@ -57,7 +59,7 @@ Armyworm images were mapped to the caterpillar category. Whitefly images were pr
 | Training | 350 | 70% |
 | Validation | 75 | 15% |
 | Testing | 75 | 15% |
-| Total | 500 | 100% |
+| **Total** | **500** | **100%** |
 
 ## Image Preprocessing
 
@@ -151,10 +153,6 @@ The reconstructed CNN model achieved a test accuracy of **70.67%** on a test dat
 
 ![Confusion Matrix](results/confusion_matrix.png)
 
-### Sample Image Prediction
-
-![Pest Prediction](results/pest_prediction.jpg)
-
 ### Detailed Evaluation Files
 
 - [Classification Report](results/classification_report.txt)
@@ -181,6 +179,8 @@ The system avoids simulated spraying activation when prediction confidence is in
 
 Prediction confidence represents the model's confidence for an individual image and is different from overall test accuracy.
 
+These sample predictions were performed using images from the collected dataset and do not constitute independent field validation.
+
 **Note:** This module is a software simulation only. No physical spraying equipment is connected or activated.
 
 ## Repository Structure
@@ -197,9 +197,9 @@ Pest-Detection-Precision-Spraying/
 |   |-- confusion_matrix.png
 |   |-- model_accuracy.png
 |   |-- model_loss.png
-|   |-- pest_prediction.jpg
 |   |-- spraying_log.json
 |
+|-- .gitignore
 |-- download_dataset.py
 |-- download_remaining.py
 |-- download_healthy.py
@@ -265,7 +265,9 @@ Replace the example path with the actual input image path.
 python precision_spraying.py "path/to/image.jpg"
 ```
 
-The prediction image and simulation log are saved in the results folder.
+The prediction image and simulation log can be generated locally in the results folder.
+
+The sample prediction image is not distributed in this repository.
 
 ## Pretrained Model
 
@@ -274,7 +276,7 @@ The trained CNN model and class labels are available in the repository.
 - [Trained CNN Model](models/pest_detection_model.keras)
 - [Class Labels](models/class_names.npy)
 
-Users can install the required dependencies and perform image classification using the pretrained model without retraining it.
+Users can install the required dependencies and perform image classification using the pretrained model without downloading the training dataset or retraining the model.
 
 ## Key Features
 
@@ -288,6 +290,7 @@ Users can install the required dependencies and perform image classification usi
 - Manual review for uncertain predictions.
 - JSON-based simulation logging.
 - Reusable trained model.
+- Dataset download scripts for reproducibility.
 
 ## Applications
 
@@ -339,7 +342,7 @@ Further improvements and independent field validation are required before practi
 
 **Peravali Harshitha**
 
-B.Tech - Electronics and Communication Engineering
+B.Tech - Electronics and Communication Engineering  
 (Data Science Specialization)
 
 GitHub: [harshithaperavali96-rgb](https://github.com/harshithaperavali96-rgb)
